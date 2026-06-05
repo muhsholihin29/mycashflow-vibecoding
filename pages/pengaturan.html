@@ -1,0 +1,56 @@
+<section class="space-y-6" data-page="pengaturan">
+  <div>
+    <p class="text-sm font-semibold text-slate-500">Preferensi aplikasi</p>
+    <h2 class="text-2xl font-bold text-slate-950 md:text-3xl">Pengaturan</h2>
+  </div>
+
+  <form id="settings-form" class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
+    <div class="grid gap-4 md:grid-cols-2">
+      <label class="block">
+        <span class="mb-2 block text-sm font-semibold text-slate-700">Nama Usaha</span>
+        <input id="business-name" name="businessName" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100" />
+      </label>
+      <label class="block">
+        <span class="mb-2 block text-sm font-semibold text-slate-700">Pemilik</span>
+        <input id="owner-name" name="ownerName" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100" />
+      </label>
+      <label class="block">
+        <span class="mb-2 block text-sm font-semibold text-slate-700">Mata Uang</span>
+        <select id="currency" name="currency" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100">
+          <option value="IDR">IDR - Rupiah</option>
+          <option value="USD">USD - Dollar</option>
+          <option value="SGD">SGD - Dollar Singapura</option>
+        </select>
+      </label>
+      <label class="block">
+        <span class="mb-2 block text-sm font-semibold text-slate-700">Format Tanggal</span>
+        <select id="date-format" name="dateFormat" class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-100">
+          <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+          <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+          <option value="MM/DD/YYYY">MM/DD/YYYY</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="mt-6 grid gap-3 md:grid-cols-2">
+      <label class="flex items-center justify-between gap-4 rounded-3xl border border-slate-200 bg-slate-50 p-4">
+        <span>
+          <span class="block text-sm font-semibold text-slate-800">Dark Mode</span>
+          <span class="text-xs text-slate-500">Toggle dummy untuk mode tampilan.</span>
+        </span>
+        <input id="dark-mode" name="darkMode" type="checkbox" class="h-5 w-5 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+      </label>
+      <label class="flex items-center justify-between gap-4 rounded-3xl border border-slate-200 bg-slate-50 p-4">
+        <span>
+          <span class="block text-sm font-semibold text-slate-800">Notifikasi</span>
+          <span class="text-xs text-slate-500">Pengingat dummy aktivitas transaksi.</span>
+        </span>
+        <input id="notifications" name="notifications" type="checkbox" class="h-5 w-5 rounded border-slate-300 text-blue-600 focus:ring-blue-500" />
+      </label>
+    </div>
+
+    <div class="mt-6 flex justify-end">
+      <button type="submit" class="rounded-2xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-[0.98]">Simpan Pengaturan</button>
+    </div>
+  </form>
+</section>

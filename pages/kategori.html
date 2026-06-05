@@ -1,0 +1,27 @@
+<section class="space-y-6" data-page="kategori">
+  <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+    <div>
+      <p class="text-sm font-semibold text-slate-500">Kelola kategori</p>
+      <h2 class="text-2xl font-bold text-slate-950 md:text-3xl">Kategori Cashflow</h2>
+    </div>
+    <button type="button" id="add-category-button" class="rounded-2xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-[0.98]">Tambah Kategori</button>
+  </div>
+
+  <div class="grid gap-6 lg:grid-cols-2">
+    <section class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
+      <div class="mb-5 flex items-center justify-between">
+        <h3 class="text-lg font-semibold text-slate-900">Pemasukan</h3>
+        <span id="income-category-count" class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">0 kategori</span>
+      </div>
+      <div id="income-category-list" class="grid gap-3 sm:grid-cols-2"></div>
+    </section>
+
+    <section class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm md:p-6">
+      <div class="mb-5 flex items-center justify-between">
+        <h3 class="text-lg font-semibold text-slate-900">Pengeluaran</h3>
+        <span id="expense-category-count" class="rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">0 kategori</span>
+      </div>
+      <div id="expense-category-list" class="grid gap-3 sm:grid-cols-2"></div>
+    </section>
+  </div>
+</section>
